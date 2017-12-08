@@ -8,3 +8,4 @@ A rewrite of the StatKeeper System is needed.
 
 
 [Database Interaction List](https://github.com/faststats/www/wiki/Database-Interaction-List)
+[Pseudo Code](https://github.com/faststats/www/wiki/Pseudo-Code)
