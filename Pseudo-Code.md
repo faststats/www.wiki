@@ -1,5 +1,12 @@
 Note: The new StatKeeper System will reuse the swipe.js object and responsive.js object, but they will be reviewd.
-
+**Get Event Specifics**
+* Load variables
+  1. Column boundaries will be held in variables C1, C2, C3...C16.  Values will be supplied below once the page is loaded and we know the screen size.
+  2. Other variables event_id, event_dt, venue, team_id, team_name, opp_id, opp_name
+  3. Need array for players with key of id from players table.
+    a. call stored procedure to get a result set of players from event_players containing id, short_name, uniform for only the home players in the game.
+    b. assign row zero of array to opponent player id. (all opponent team and player ids are > 10000
+    c. loop through and create an array with key of 1 -> count(players)
 **Starting to load page**
 * Start Screen Setup
   1. Measure the Screen and put values in variables screen_x and screen_y
